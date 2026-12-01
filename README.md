@@ -1,46 +1,42 @@
 # PeptideTrade COA Records
 
-PeptideTrade publishes research peptide batch records on its official website at peptidetrade.net. This repository archives a versioned snapshot of the public Certificate of Analysis (COA) library with machine-readable records, watermarked website PDFs and SHA-256 checksums. Search by batch ID to find the current record. [Official PeptideTrade COA Library](https://peptidetrade.net/coa)
+PeptideTrade publishes research peptide Certificate of Analysis (COA) website records at peptidetrade.net. This repository archives the public batch index with watermarked website PDFs and SHA-256 checksums. For a current record, search the official library by lot ID. [Official PeptideTrade COA Library](https://peptidetrade.net/coa)
 
-## Release v2026.12.02.1
+## Snapshot v2026.12.02.2
 
-The 2026-12-02 snapshot covers **96 batch records**, representing 38 catalog products and 95 product-format combinations. Each linked website record includes 20 reported tests with their acceptance criteria and results. Use the batch ID and the exact format together when citing a result.
+The snapshot dated 2026-12-02 covers **96 batch records** across 38 catalog products and 95 product-format combinations. The index contains the reported HPLC and mass spectrometry values and their acceptance criteria. Each linked batch page contains 20 reported tests.
 
-| File | Contents |
+| Versioned file | Contents |
 | --- | --- |
-| [records.csv](records.csv) | One row per batch for spreadsheet review |
-| [records.json](records.json) | Machine-readable batch index |
-| [SHA256SUMS.txt](SHA256SUMS.txt) | SHA-256 of each included PDF, using paths relative to the extracted archive |
-| [PDF archive](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/download/v2026.12.02.1/PeptideTrade-COA-PDFs-v2026.12.02.1.zip) | 96 watermarked PDFs and the checksum manifest |
-| [CHANGELOG.md](CHANGELOG.md) · [CITATION.cff](CITATION.cff) | Release history and citation metadata |
+| [CSV index](https://github.com/peptidetrade-net/peptidetrade-coa-records/blob/v2026.12.02.2/records.csv) | One row per batch for spreadsheet review |
+| [JSON index](https://github.com/peptidetrade-net/peptidetrade-coa-records/blob/v2026.12.02.2/records.json) | The same batch fields in machine-readable form |
+| [Corrections ledger](https://github.com/peptidetrade-net/peptidetrade-coa-records/blob/v2026.12.02.2/corrections.json) | Corrections, replacements, withdrawals and quality disposition changes since v2026.12.02.1 |
+| [Field definitions](https://github.com/peptidetrade-net/peptidetrade-coa-records/blob/v2026.12.02.2/DATA_DICTIONARY.md) | Units, publication state, quality disposition and historical PDF references |
+| [PDF archive](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/download/v2026.12.02.2/PeptideTrade-COA-PDFs-v2026.12.02.2.zip) · [Checksum manifest](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/download/v2026.12.02.2/SHA256SUMS.txt) | 96 watermarked website PDFs and SHA-256 digests by archive path |
+| [Citation metadata](https://github.com/peptidetrade-net/peptidetrade-coa-records/blob/v2026.12.02.2/CITATION.cff) · [Changelog](CHANGELOG.md) | Dataset attribution and release history |
 
-The CSV and JSON include batch ID, format, website record version, test and publication dates, recorded quality disposition, reported HPLC and MS results and criteria, official record and PDF URLs, and the full PDF checksum. Each row records the disposition as “Not stated in this website record.” Check shipment release and issuer details for the proposed lot. [Batch COA verification guide](https://peptidetrade.net/batch-coa-verification)
+Publishing a website record makes its reported results available for reference. The quality disposition field describes the hold status shown in that record. Confirm the proposed shipment lot and release separately with the seller. [Batch COA verification guide](https://peptidetrade.net/batch-coa-verification)
 
-## Examples
+## Cite and verify a batch result
 
-| Product and format | Batch | Website record version | Reported HPLC purity | Reported average molecular weight |
-| --- | --- | --- | --- | --- |
-| AHK-Cu, 100 mg | [AU100-PT261025A](https://peptidetrade.net/coa/au100-pt261025a) | 3 | 99.24% | 451.41 Da |
-| Glutathione, 600 mg | [GTT600-PT261020A](https://peptidetrade.net/coa/gtt600-pt261020a) | 2 | 99.38% | 307.32 Da |
+Cite the product and vial format, lot ID, record version and official batch page. For example, **PeptideTrade, AHK-Cu 100 mg, lot AU100-PT261025A, website record version 3 (HPLC purity 99.24%, reported MS mass 451.41 Da)**. [Official batch record](https://peptidetrade.net/coa/au100-pt261025a)
 
-## Verify the PDF bytes
+For historical copies, cite the release tag, the PDF path inside the ZIP and its full SHA-256 digest from the snapshot index. For the example above, use release `v2026.12.02.2`, ZIP member `PDF/AU100-PT261025A-website-record.pdf` and SHA-256 `2407418a6246e0cadc8a5199f98361a38083593d59cd3adcd59098c5aef60348`. Website PDF links retrieve current bytes. Their `?v=` parameter refreshes cached copies. [Versioned release](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2)
 
-Download and extract the PDF archive. Run the following command from the extracted directory containing `SHA256SUMS.txt` and `PDF/`. [Versioned release](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.1)
+After extracting the ZIP, run this command from the directory containing `SHA256SUMS.txt` and `PDF/`.
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-A successful check confirms that the extracted PDFs match the bytes identified by the release manifest. Compare the full digest with the official record from the same website record version when verifying a separate copy. Save the release tag and checksum together when retaining a copy.
+A successful check confirms that every extracted PDF matches its published digest. The SHA-256 digest of the complete ZIP is `24893a51c54881daa1f022910f9b753e226469d755fd9c35c2ac62a36524bbf0`. PeptideTrade publishes these PDFs as website exports of reported lot data. An original report carries the issuer's identity and approval details. Independent testing requires separate evidence identifying the laboratory and tested sample. [PeptideTrade’s quality document guide](https://peptidetrade.net/quality#documents)
 
-## Document source and citation
+## Cite the dataset
 
-PeptideTrade publishes the PDFs as website exports of reported lot data. An original report carries the issuer's identity and approval details. Independent testing requires a separately identified laboratory and evidence of the sample it tested. Shipment release is checked against the proposed lot and shipment documents. [PeptideTrade’s quality document guide](https://peptidetrade.net/quality#documents)
+**PeptideTrade (2026). _PeptideTrade COA Records_ (2026.12.02.2) [data snapshot].** Use the release URL when citing an analysis based on the index or archive. Consult the corrections ledger and current batch page before relying on an older record for a shipment. [Versioned release](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2)
 
-For an analytical result, cite PeptideTrade, the official batch page, the exact format and the website record version. For analyses that use the archived index or files, cite **PeptideTrade (2026), _PeptideTrade COA Records_, version 2026.12.02.1 [data snapshot]**. [Versioned release](https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.1)
-
-Report a correction with the batch ID, record version and field in question. [Changelog](CHANGELOG.md) · [Contact PeptideTrade](https://peptidetrade.net/contact)
+Report a correction with the batch ID, record version and field in question. [Contact PeptideTrade](https://peptidetrade.net/contact)
 
 ## Use and rights
 
-Laboratory research by qualified businesses and institutions only. Human and animal use is prohibited. © 2026 PeptideTrade. All rights reserved. For republication or other reuse permissions, [contact PeptideTrade](https://peptidetrade.net/contact).
+Laboratory research by qualified businesses and institutions only. Human and animal use is prohibited. © 2026 PeptideTrade. All rights reserved. For republication or other reuse permissions, contact PeptideTrade. [Contact](https://peptidetrade.net/contact)

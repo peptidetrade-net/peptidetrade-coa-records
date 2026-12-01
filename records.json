@@ -13,7 +13,14 @@
     "ms_criterion": "1815.1±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/10ad-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/10AD-PT261017A-website-record.pdf?v=561e42ffde58",
-    "pdf_sha256": "561e42ffde58c5e9c7616705f200aed0f4c25ddea90d2df84949c6fa5f64756e"
+    "pdf_sha256": "561e42ffde58c5e9c7616705f200aed0f4c25ddea90d2df84949c6fa5f64756e",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/10AD-PT261017A-website-record.pdf"
   },
   {
     "product_name": "SS-31 (Elamipretide)",
@@ -29,7 +36,14 @@
     "ms_criterion": "639.80±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/2s10-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/2S10-PT261018A-website-record.pdf?v=c7ee36d89827",
-    "pdf_sha256": "c7ee36d898273ca5aec9afa7e41cdaf33070a538d53de0cacf20604298e08428"
+    "pdf_sha256": "c7ee36d898273ca5aec9afa7e41cdaf33070a538d53de0cacf20604298e08428",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/2S10-PT261018A-website-record.pdf"
   },
   {
     "product_name": "SS-31 (Elamipretide)",
@@ -45,7 +59,14 @@
     "ms_criterion": "639.80±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/2s5-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/2S5-PT261018A-website-record.pdf?v=3f8a43377b2a",
-    "pdf_sha256": "3f8a43377b2ae73ebabea21e635286684304f0bfed666d89ca5b4c2e00e7e36c"
+    "pdf_sha256": "3f8a43377b2ae73ebabea21e635286684304f0bfed666d89ca5b4c2e00e7e36c",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/2S5-PT261018A-website-record.pdf"
   },
   {
     "product_name": "SS-31 (Elamipretide)",
@@ -61,7 +82,14 @@
     "ms_criterion": "639.80±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/2s50-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/2S50-PT261018A-website-record.pdf?v=72d66e5627cd",
-    "pdf_sha256": "72d66e5627cd2ecd4f5e27fd1d43ba7d29044c3cfe82ead55189236ba3c38244"
+    "pdf_sha256": "72d66e5627cd2ecd4f5e27fd1d43ba7d29044c3cfe82ead55189236ba3c38244",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/2S50-PT261018A-website-record.pdf"
   },
   {
     "product_name": "AOD-9604",
@@ -77,7 +105,14 @@
     "ms_criterion": "1815.1±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/5ad-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/5AD-PT261017A-website-record.pdf?v=01e4991ab977",
-    "pdf_sha256": "01e4991ab977fb1b5e0e65665849aba6e7d657d062aeb384adf03aca6b2e03e3"
+    "pdf_sha256": "01e4991ab977fb1b5e0e65665849aba6e7d657d062aeb384adf03aca6b2e03e3",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/5AD-PT261017A-website-record.pdf"
   },
   {
     "product_name": "AHK-Cu",
@@ -93,7 +128,14 @@
     "ms_criterion": "451.39±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/au100-pt261025a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/AU100-PT261025A-website-record.pdf?v=2407418a6246",
-    "pdf_sha256": "2407418a6246e0cadc8a5199f98361a38083593d59cd3adcd59098c5aef60348"
+    "pdf_sha256": "2407418a6246e0cadc8a5199f98361a38083593d59cd3adcd59098c5aef60348",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/AU100-PT261025A-website-record.pdf"
   },
   {
     "product_name": "AHK-Cu",
@@ -109,7 +151,14 @@
     "ms_criterion": "451.39±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/au50-pt261025a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/AU50-PT261025A-website-record.pdf?v=854969df823a",
-    "pdf_sha256": "854969df823a2b247cf96b2dc78a84b1817d2dc81aee5a59a221e2e95bc80782"
+    "pdf_sha256": "854969df823a2b247cf96b2dc78a84b1817d2dc81aee5a59a221e2e95bc80782",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/AU50-PT261025A-website-record.pdf"
   },
   {
     "product_name": "BPC-157 / TB blend",
@@ -125,7 +174,14 @@
     "ms_criterion": "BPC-157 1420.1±0.1Da TB500 889.01±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/bb10-pt261016a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BB10-PT261016A-website-record.pdf?v=d71da33d04de",
-    "pdf_sha256": "d71da33d04ded2956123aed8d39909e79d935c387e970c8a2b2d56cc1b3c3439"
+    "pdf_sha256": "d71da33d04ded2956123aed8d39909e79d935c387e970c8a2b2d56cc1b3c3439",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BB10-PT261016A-website-record.pdf"
   },
   {
     "product_name": "BPC-157 / TB blend",
@@ -141,7 +197,14 @@
     "ms_criterion": "BPC-157 1420.1±0.1Da TB500 889.01±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/bb20-pt261016a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BB20-PT261016A-website-record.pdf?v=2d50f11f72e8",
-    "pdf_sha256": "2d50f11f72e8797674bb94ba4b4187f6b36104c07df06da64e7947412f7faf35"
+    "pdf_sha256": "2d50f11f72e8797674bb94ba4b4187f6b36104c07df06da64e7947412f7faf35",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BB20-PT261016A-website-record.pdf"
   },
   {
     "product_name": "GLOW-Blend",
@@ -157,7 +220,14 @@
     "ms_criterion": "BPC-157 1420.1±0.1Da TB500 889.01±0.1Da GHK-CU 401.91±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/bbg70-pt261011a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BBG70-PT261011A-website-record.pdf?v=a9c3e92520be",
-    "pdf_sha256": "a9c3e92520bede030f9d7242a4e7f6d9b0dcfc1c3c9335bbe23e27ce1227b7e9"
+    "pdf_sha256": "a9c3e92520bede030f9d7242a4e7f6d9b0dcfc1c3c9335bbe23e27ce1227b7e9",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BBG70-PT261011A-website-record.pdf"
   },
   {
     "product_name": "GLOW-Blend",
@@ -173,7 +243,14 @@
     "ms_criterion": "BPC-157 1420.01±0.1 Da / TB500 889.01±0.1 Da / GHK-CU 401.91 ±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/bbg70-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BBG70-PT261021A-website-record.pdf?v=ca8c11e98b9e",
-    "pdf_sha256": "ca8c11e98b9eb96b49535560522b382d43e82ae68783e1ae7b7e541dfe2c2419"
+    "pdf_sha256": "ca8c11e98b9eb96b49535560522b382d43e82ae68783e1ae7b7e541dfe2c2419",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BBG70-PT261021A-website-record.pdf"
   },
   {
     "product_name": "BPC-157",
@@ -189,7 +266,14 @@
     "ms_criterion": "1419.5±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/bc10-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BC10-PT261018A-website-record.pdf?v=b7230e2c7773",
-    "pdf_sha256": "b7230e2c7773b7d85e5e916a45a01352b07841820253f1828ee81c4610031574"
+    "pdf_sha256": "b7230e2c7773b7d85e5e916a45a01352b07841820253f1828ee81c4610031574",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BC10-PT261018A-website-record.pdf"
   },
   {
     "product_name": "BPC-157",
@@ -205,7 +289,14 @@
     "ms_criterion": "1419.5±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/bc5-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BC5-PT261018A-website-record.pdf?v=f191efb851ae",
-    "pdf_sha256": "f191efb851ae352a51a00024cddcfcbe9cce381b0e028bcfccbe0df377e4908a"
+    "pdf_sha256": "f191efb851ae352a51a00024cddcfcbe9cce381b0e028bcfccbe0df377e4908a",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BC5-PT261018A-website-record.pdf"
   },
   {
     "product_name": "TB-500 (Thymosin β4 17-23)",
@@ -221,7 +312,14 @@
     "ms_criterion": "889.01±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/bt10-pt261022a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BT10-PT261022A-website-record.pdf?v=5f29b7484f77",
-    "pdf_sha256": "5f29b7484f775998021bf66fd75621714fa15c9bed1727a5f3b06b697b46c24b"
+    "pdf_sha256": "5f29b7484f775998021bf66fd75621714fa15c9bed1727a5f3b06b697b46c24b",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BT10-PT261022A-website-record.pdf"
   },
   {
     "product_name": "TB-500 (Thymosin β4 17-23)",
@@ -237,7 +335,14 @@
     "ms_criterion": "889.01±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/bt5-pt261022a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/BT5-PT261022A-website-record.pdf?v=f8e48cd488ba",
-    "pdf_sha256": "f8e48cd488ba362f9e22e00c016d59e12f20b4b24e1d7ed894c221c3003dba97"
+    "pdf_sha256": "f8e48cd488ba362f9e22e00c016d59e12f20b4b24e1d7ed894c221c3003dba97",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/BT5-PT261022A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295 with DAC",
@@ -253,7 +358,14 @@
     "ms_criterion": "3647.28±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cd10-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CD10-PT261017A-website-record.pdf?v=4ff71e3caec6",
-    "pdf_sha256": "4ff71e3caec6b9e50cdd988df9d24d46a8b1209632535c22b6de31f8963ed29b"
+    "pdf_sha256": "4ff71e3caec6b9e50cdd988df9d24d46a8b1209632535c22b6de31f8963ed29b",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CD10-PT261017A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295 with DAC",
@@ -269,7 +381,14 @@
     "ms_criterion": "3647.28±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cd5-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CD5-PT261017A-website-record.pdf?v=711197710e72",
-    "pdf_sha256": "711197710e728666024aea055ea81acf3217e9cb96ac306a9d66a1bf33b7b2ff"
+    "pdf_sha256": "711197710e728666024aea055ea81acf3217e9cb96ac306a9d66a1bf33b7b2ff",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CD5-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Cagrilintide",
@@ -285,7 +404,14 @@
     "ms_criterion": "4409.01±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cgl10-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CGL10-PT261017A-website-record.pdf?v=2dcc96692d13",
-    "pdf_sha256": "2dcc96692d13b6e10113a4c324d40278e5b2b5692194a16695c2b7c02ba1c6d2"
+    "pdf_sha256": "2dcc96692d13b6e10113a4c324d40278e5b2b5692194a16695c2b7c02ba1c6d2",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CGL10-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Cagrilintide",
@@ -301,7 +427,14 @@
     "ms_criterion": "4409.01±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cgl2-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CGL2-PT261017A-website-record.pdf?v=b900e24b19f4",
-    "pdf_sha256": "b900e24b19f43a8fea1bcc6a55e9442b3250a30628fd2680c79144e54a738093"
+    "pdf_sha256": "b900e24b19f43a8fea1bcc6a55e9442b3250a30628fd2680c79144e54a738093",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CGL2-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Cagrilintide",
@@ -317,7 +450,14 @@
     "ms_criterion": "4409.01±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cgl5-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CGL5-PT261017A-website-record.pdf?v=e3d85a53c13b",
-    "pdf_sha256": "e3d85a53c13b5f993ccc23ae8c0d33e0c6d6b84db6b1769a55365c7b85864f64"
+    "pdf_sha256": "e3d85a53c13b5f993ccc23ae8c0d33e0c6d6b84db6b1769a55365c7b85864f64",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CGL5-PT261017A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295 without DAC (Mod GRF 1-29)",
@@ -333,7 +473,14 @@
     "ms_criterion": "3367.90±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cnd10-pt261015a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CND10-PT261015A-website-record.pdf?v=4a666949736b",
-    "pdf_sha256": "4a666949736bd89d9ce74a1fdde2a4c748d56459a66fabec1d766fd0855db250"
+    "pdf_sha256": "4a666949736bd89d9ce74a1fdde2a4c748d56459a66fabec1d766fd0855db250",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CND10-PT261015A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295 without DAC (Mod GRF 1-29)",
@@ -349,7 +496,14 @@
     "ms_criterion": "3367.90±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cnd2-pt261022a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CND2-PT261022A-website-record.pdf?v=58664343c52f",
-    "pdf_sha256": "58664343c52f5e06f6944cf391d7dcec12f4088f9428b2e6efb68e8ea0e39a81"
+    "pdf_sha256": "58664343c52f5e06f6944cf391d7dcec12f4088f9428b2e6efb68e8ea0e39a81",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CND2-PT261022A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295 without DAC (Mod GRF 1-29)",
@@ -365,7 +519,14 @@
     "ms_criterion": "3367.90±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cnd5-pt261015a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CND5-PT261015A-website-record.pdf?v=d8b61d3ae5e8",
-    "pdf_sha256": "d8b61d3ae5e88871c4b398fe05fe92f22bf5b51d417ee0e0e495226ed2e08c98"
+    "pdf_sha256": "d8b61d3ae5e88871c4b398fe05fe92f22bf5b51d417ee0e0e495226ed2e08c98",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CND5-PT261015A-website-record.pdf"
   },
   {
     "product_name": "CJC-1295-No-DAC-Ipamorelin",
@@ -381,7 +542,14 @@
     "ms_criterion": "CJC-1295 No DAC 3367.9 ±1.0Da / IPA 711.83 ±1.0Da",
     "official_batch_url": "https://peptidetrade.net/coa/cp10-pt261016a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CP10-PT261016A-website-record.pdf?v=a8ee056f53f8",
-    "pdf_sha256": "a8ee056f53f8cdea81cb43963c3fce52c9989be636601f28979bd9c5031b3028"
+    "pdf_sha256": "a8ee056f53f8cdea81cb43963c3fce52c9989be636601f28979bd9c5031b3028",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CP10-PT261016A-website-record.pdf"
   },
   {
     "product_name": "GHK-Cu (Copper Tripeptide-1)",
@@ -397,7 +565,14 @@
     "ms_criterion": "401.91±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cu100-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CU100-PT261018A-website-record.pdf?v=c8d7ffcf359d",
-    "pdf_sha256": "c8d7ffcf359d78c6b09edf4efafec3defecdc751f147b522a836758f43aaf071"
+    "pdf_sha256": "c8d7ffcf359d78c6b09edf4efafec3defecdc751f147b522a836758f43aaf071",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CU100-PT261018A-website-record.pdf"
   },
   {
     "product_name": "GHK-Cu (Copper Tripeptide-1)",
@@ -413,7 +588,14 @@
     "ms_criterion": "401.91±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/cu50-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/CU50-PT261018A-website-record.pdf?v=d85789e2b825",
-    "pdf_sha256": "d85789e2b825779677ee9e2c057d06ea6c2e9a3f7cd329fb1a87d2d489c9ec72"
+    "pdf_sha256": "d85789e2b825779677ee9e2c057d06ea6c2e9a3f7cd329fb1a87d2d489c9ec72",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/CU50-PT261018A-website-record.pdf"
   },
   {
     "product_name": "DSIP (Delta Sleep-Inducing Peptide)",
@@ -429,7 +611,14 @@
     "ms_criterion": "848.81±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ds10-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/DS10-PT261017A-website-record.pdf?v=f4c2b4a4c2d0",
-    "pdf_sha256": "f4c2b4a4c2d092acddb9c090b16c9c9d70c7d3f496e5e6b2e8b8fef4ce69d6f1"
+    "pdf_sha256": "f4c2b4a4c2d092acddb9c090b16c9c9d70c7d3f496e5e6b2e8b8fef4ce69d6f1",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/DS10-PT261017A-website-record.pdf"
   },
   {
     "product_name": "DSIP (Delta Sleep-Inducing Peptide)",
@@ -445,7 +634,14 @@
     "ms_criterion": "848.81±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ds20-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/DS20-PT261017A-website-record.pdf?v=a893bf391b7e",
-    "pdf_sha256": "a893bf391b7ebfec8eafea70d185f40b1f7634d96e63ff2efd9af4306a9f586e"
+    "pdf_sha256": "a893bf391b7ebfec8eafea70d185f40b1f7634d96e63ff2efd9af4306a9f586e",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/DS20-PT261017A-website-record.pdf"
   },
   {
     "product_name": "DSIP (Delta Sleep-Inducing Peptide)",
@@ -461,7 +657,14 @@
     "ms_criterion": "848.81±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ds5-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/DS5-PT261017A-website-record.pdf?v=92aa69a93867",
-    "pdf_sha256": "92aa69a93867c77e4fa2bdf23ae5531419e108b940730bbb92e1d88b82b7da8a"
+    "pdf_sha256": "92aa69a93867c77e4fa2bdf23ae5531419e108b940730bbb92e1d88b82b7da8a",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/DS5-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Epithalon (AEDG)",
@@ -477,7 +680,14 @@
     "ms_criterion": "390.35±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/et10-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/ET10-PT261018A-website-record.pdf?v=d4479f40b80e",
-    "pdf_sha256": "d4479f40b80e4f7ad9ed515b0b7548ebe2e0850eb293ec01b99557066874c647"
+    "pdf_sha256": "d4479f40b80e4f7ad9ed515b0b7548ebe2e0850eb293ec01b99557066874c647",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/ET10-PT261018A-website-record.pdf"
   },
   {
     "product_name": "Epithalon (AEDG)",
@@ -493,7 +703,14 @@
     "ms_criterion": "390.35±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/et50-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/ET50-PT261018A-website-record.pdf?v=cff7e309e703",
-    "pdf_sha256": "cff7e309e7038969d95ca5baf44b2037002073129419c539ff05b0edf77fbe69"
+    "pdf_sha256": "cff7e309e7038969d95ca5baf44b2037002073129419c539ff05b0edf77fbe69",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/ET50-PT261018A-website-record.pdf"
   },
   {
     "product_name": "Glutathione",
@@ -509,7 +726,14 @@
     "ms_criterion": "307.31±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/gtt1500-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/GTT1500-PT261021A-website-record.pdf?v=d66970ee1677",
-    "pdf_sha256": "d66970ee1677edaa50f683a1512fad406e08aba00603be492e8c540e8debbb15"
+    "pdf_sha256": "d66970ee1677edaa50f683a1512fad406e08aba00603be492e8c540e8debbb15",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/GTT1500-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Glutathione",
@@ -525,7 +749,14 @@
     "ms_criterion": "307.31±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/gtt600-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/GTT600-PT261020A-website-record.pdf?v=99f9d0e698a3",
-    "pdf_sha256": "99f9d0e698a35030125952c90491a2b8925f293ad39a2cc4b48e0cd7908d9870"
+    "pdf_sha256": "99f9d0e698a35030125952c90491a2b8925f293ad39a2cc4b48e0cd7908d9870",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/GTT600-PT261020A-website-record.pdf"
   },
   {
     "product_name": "IGF-1 LR3",
@@ -541,7 +772,14 @@
     "ms_criterion": "9111.50±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ig01-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/IG01-PT261021A-website-record.pdf?v=feccda17bce2",
-    "pdf_sha256": "feccda17bce224a2f1b94d0f1e9a291e99defd684f0f7db6f742bb6ba81fa807"
+    "pdf_sha256": "feccda17bce224a2f1b94d0f1e9a291e99defd684f0f7db6f742bb6ba81fa807",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/IG01-PT261021A-website-record.pdf"
   },
   {
     "product_name": "IGF-1 LR3",
@@ -557,7 +795,14 @@
     "ms_criterion": "9111.50±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ig1-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/IG1-PT261021A-website-record.pdf?v=cb35601fde68",
-    "pdf_sha256": "cb35601fde68363c63f7a27d55d99294ca78025db71da7dbbfb64d4ec6b29129"
+    "pdf_sha256": "cb35601fde68363c63f7a27d55d99294ca78025db71da7dbbfb64d4ec6b29129",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/IG1-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Ipamorelin",
@@ -573,7 +818,14 @@
     "ms_criterion": "711.87±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ip10-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/IP10-PT261019A-website-record.pdf?v=e632e16789f3",
-    "pdf_sha256": "e632e16789f39a46816f77420600531ac2c20c7d18c8629438e49b5961301f11"
+    "pdf_sha256": "e632e16789f39a46816f77420600531ac2c20c7d18c8629438e49b5961301f11",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/IP10-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Ipamorelin",
@@ -589,7 +841,14 @@
     "ms_criterion": "711.87±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ip5-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/IP5-PT261019A-website-record.pdf?v=c42aaaff90f8",
-    "pdf_sha256": "c42aaaff90f892c5ee57287e9d1cc806d1e533b0bd5c3df6b2ead8e0ea5a6877"
+    "pdf_sha256": "c42aaaff90f892c5ee57287e9d1cc806d1e533b0bd5c3df6b2ead8e0ea5a6877",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/IP5-PT261019A-website-record.pdf"
   },
   {
     "product_name": "KLOW-Blend",
@@ -605,7 +864,14 @@
     "ms_criterion": "GHK-Cu 401.91±0.1 Da / BPC-157 1419.58 ±0.1 Da / TB-500 889.01±0.1 Da / KPV 342.44 ± 0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/klow80-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/KLOW80-PT261017A-website-record.pdf?v=9a9c4c44a4ed",
-    "pdf_sha256": "9a9c4c44a4ed8ad47fab5c6bd12dfed0b840497be793d2339affd8eb00d4b6db"
+    "pdf_sha256": "9a9c4c44a4ed8ad47fab5c6bd12dfed0b840497be793d2339affd8eb00d4b6db",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/KLOW80-PT261017A-website-record.pdf"
   },
   {
     "product_name": "KPV",
@@ -621,7 +887,14 @@
     "ms_criterion": "342.44±1.0Da",
     "official_batch_url": "https://peptidetrade.net/coa/kpv10-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/KPV10-PT261019A-website-record.pdf?v=d3cf47b4340b",
-    "pdf_sha256": "d3cf47b4340b37e22f45459f8842467ffcf5f71a8d84fc1c3eb4bbc5672d2d05"
+    "pdf_sha256": "d3cf47b4340b37e22f45459f8842467ffcf5f71a8d84fc1c3eb4bbc5672d2d05",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/KPV10-PT261019A-website-record.pdf"
   },
   {
     "product_name": "KPV",
@@ -637,7 +910,14 @@
     "ms_criterion": "342.44±1.0Da",
     "official_batch_url": "https://peptidetrade.net/coa/kpv5-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/KPV5-PT261019A-website-record.pdf?v=0ab92ce593fd",
-    "pdf_sha256": "0ab92ce593fddc637681b998898f1279483ab204bbaf50958f631abacebd9f98"
+    "pdf_sha256": "0ab92ce593fddc637681b998898f1279483ab204bbaf50958f631abacebd9f98",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/KPV5-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Kisspeptin-10",
@@ -653,7 +933,14 @@
     "ms_criterion": "1302.44±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ks10-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/KS10-PT261020A-website-record.pdf?v=bae931ee73c3",
-    "pdf_sha256": "bae931ee73c3e1c82bec8d8341cb9fe57ecfdd92b364f48aed8a264e349af976"
+    "pdf_sha256": "bae931ee73c3e1c82bec8d8341cb9fe57ecfdd92b364f48aed8a264e349af976",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/KS10-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Kisspeptin-10",
@@ -669,7 +956,14 @@
     "ms_criterion": "1302.44±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ks5-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/KS5-PT261020A-website-record.pdf?v=d57033ea2c59",
-    "pdf_sha256": "d57033ea2c594663e6be59affdec7d7bb6ea53d09a47a1635bbafb9119cbcf06"
+    "pdf_sha256": "d57033ea2c594663e6be59affdec7d7bb6ea53d09a47a1635bbafb9119cbcf06",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/KS5-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Melanotan-2",
@@ -685,7 +979,14 @@
     "ms_criterion": "1024.18±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ml10-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/ML10-PT261020A-website-record.pdf?v=45096c34aefc",
-    "pdf_sha256": "45096c34aefcf5b8dd143bd400e7acafaaee5c286b49541af7d78692e02fea08"
+    "pdf_sha256": "45096c34aefcf5b8dd143bd400e7acafaaee5c286b49541af7d78692e02fea08",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/ML10-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Melanotan-2",
@@ -701,7 +1002,14 @@
     "ms_criterion": "1024.18±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ml5-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/ML5-PT261020A-website-record.pdf?v=c6ccad71aea4",
-    "pdf_sha256": "c6ccad71aea4c057223225b427ac8d688cc143e3a4eac2c2aeaacd7a62a7ec20"
+    "pdf_sha256": "c6ccad71aea4c057223225b427ac8d688cc143e3a4eac2c2aeaacd7a62a7ec20",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/ML5-PT261020A-website-record.pdf"
   },
   {
     "product_name": "MOTS-c",
@@ -717,7 +1025,14 @@
     "ms_criterion": "2174.61±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ms10-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/MS10-PT261020A-website-record.pdf?v=32d02ed7cbbb",
-    "pdf_sha256": "32d02ed7cbbb0d76c5e11e978b576346f051393503623d653b778d93e083825a"
+    "pdf_sha256": "32d02ed7cbbb0d76c5e11e978b576346f051393503623d653b778d93e083825a",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/MS10-PT261020A-website-record.pdf"
   },
   {
     "product_name": "MOTS-c",
@@ -733,7 +1048,14 @@
     "ms_criterion": "2174.61±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ms15-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/MS15-PT261020A-website-record.pdf?v=1e6bda19ad5d",
-    "pdf_sha256": "1e6bda19ad5da23434f2e32bca9832b52e65deaaca714e884d908f087e316009"
+    "pdf_sha256": "1e6bda19ad5da23434f2e32bca9832b52e65deaaca714e884d908f087e316009",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/MS15-PT261020A-website-record.pdf"
   },
   {
     "product_name": "MOTS-c",
@@ -749,7 +1071,14 @@
     "ms_criterion": "2174.61±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ms20-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/MS20-PT261020A-website-record.pdf?v=749398951ec7",
-    "pdf_sha256": "749398951ec735cb564fbb258c13b443f1a28882478bc8021a4e0fe79ebf0f84"
+    "pdf_sha256": "749398951ec735cb564fbb258c13b443f1a28882478bc8021a4e0fe79ebf0f84",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/MS20-PT261020A-website-record.pdf"
   },
   {
     "product_name": "MOTS-c",
@@ -765,7 +1094,14 @@
     "ms_criterion": "2174.61±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ms40-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/MS40-PT261020A-website-record.pdf?v=62e5563382ca",
-    "pdf_sha256": "62e5563382ca14dedc926e17b8ccd0875664f3f8d8c7ec322e5414f6466c6cbe"
+    "pdf_sha256": "62e5563382ca14dedc926e17b8ccd0875664f3f8d8c7ec322e5414f6466c6cbe",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/MS40-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Melanotan I",
@@ -781,7 +1117,14 @@
     "ms_criterion": "1646.85±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/mt1-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/MT1-PT261020A-website-record.pdf?v=5faf1119c5f1",
-    "pdf_sha256": "5faf1119c5f139c8294e3ec0eea453085d4c47da94cd5ecf937385fc28a64f99"
+    "pdf_sha256": "5faf1119c5f139c8294e3ec0eea453085d4c47da94cd5ecf937385fc28a64f99",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/MT1-PT261020A-website-record.pdf"
   },
   {
     "product_name": "NAD",
@@ -797,7 +1140,14 @@
     "ms_criterion": "663.43±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/nj100-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/NJ100-PT261020A-website-record.pdf?v=4f3a9272da91",
-    "pdf_sha256": "4f3a9272da917767125c36845b36cfac3ad206836e1031f1623b6135b36f039a"
+    "pdf_sha256": "4f3a9272da917767125c36845b36cfac3ad206836e1031f1623b6135b36f039a",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/NJ100-PT261020A-website-record.pdf"
   },
   {
     "product_name": "NAD",
@@ -813,7 +1163,14 @@
     "ms_criterion": "663.43±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/nj1000-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/NJ1000-PT261020A-website-record.pdf?v=c1e2396df11f",
-    "pdf_sha256": "c1e2396df11fb0f3f5057379d6ee99f2bb105d424f496bd0d27a29c4d5a8117b"
+    "pdf_sha256": "c1e2396df11fb0f3f5057379d6ee99f2bb105d424f496bd0d27a29c4d5a8117b",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/NJ1000-PT261020A-website-record.pdf"
   },
   {
     "product_name": "NAD",
@@ -829,7 +1186,14 @@
     "ms_criterion": "663.43±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/nj500-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/NJ500-PT261020A-website-record.pdf?v=596ea58c8855",
-    "pdf_sha256": "596ea58c88559ab4b1c11ffb70c431657ce5fa13dfae065d575645d586ba4459"
+    "pdf_sha256": "596ea58c88559ab4b1c11ffb70c431657ce5fa13dfae065d575645d586ba4459",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/NJ500-PT261020A-website-record.pdf"
   },
   {
     "product_name": "SNAP-8 (Acetyl Octapeptide-3)",
@@ -845,7 +1209,14 @@
     "ms_criterion": "1075.16±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/np810-pt261025a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/NP810-PT261025A-website-record.pdf?v=baf3d2dd2db0",
-    "pdf_sha256": "baf3d2dd2db08989dea17eabd9a76d996f350fb06edbd72f9478d33ddfc6c54f"
+    "pdf_sha256": "baf3d2dd2db08989dea17eabd9a76d996f350fb06edbd72f9478d33ddfc6c54f",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/NP810-PT261025A-website-record.pdf"
   },
   {
     "product_name": "SNAP-8 (Acetyl Octapeptide-3)",
@@ -861,7 +1232,14 @@
     "ms_criterion": "1075.16±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/np8100-pt261025a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/NP8100-PT261025A-website-record.pdf?v=b1b32bb54a7b",
-    "pdf_sha256": "b1b32bb54a7b304c36d24d57db32b6b8b724d901ab39195823319058cf69d96e"
+    "pdf_sha256": "b1b32bb54a7b304c36d24d57db32b6b8b724d901ab39195823319058cf69d96e",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/NP8100-PT261025A-website-record.pdf"
   },
   {
     "product_name": "Oxytocin Acetate",
@@ -877,7 +1255,14 @@
     "ms_criterion": "1007.19±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ot10-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/OT10-PT261019A-website-record.pdf?v=4048cb98c472",
-    "pdf_sha256": "4048cb98c47240ed1c34979d838d01a8beb3144390348cc05663097bfb5cc3d3"
+    "pdf_sha256": "4048cb98c47240ed1c34979d838d01a8beb3144390348cc05663097bfb5cc3d3",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/OT10-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Oxytocin Acetate",
@@ -893,7 +1278,14 @@
     "ms_criterion": "1007.19±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ot2-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/OT2-PT261019A-website-record.pdf?v=671941d9c644",
-    "pdf_sha256": "671941d9c6448280fffad1b4d92dcb68b17aa161edf88e84b9ebe6a4ce13e5a2"
+    "pdf_sha256": "671941d9c6448280fffad1b4d92dcb68b17aa161edf88e84b9ebe6a4ce13e5a2",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/OT2-PT261019A-website-record.pdf"
   },
   {
     "product_name": "PT-141",
@@ -909,7 +1301,14 @@
     "ms_criterion": "1025.16±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/p41-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/P41-PT261019A-website-record.pdf?v=361887cfd102",
-    "pdf_sha256": "361887cfd102b340a776a9cec759dd785db180e882af82153d181e7b5d29ce74"
+    "pdf_sha256": "361887cfd102b340a776a9cec759dd785db180e882af82153d181e7b5d29ce74",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/P41-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Pinealon (EDR)",
@@ -925,7 +1324,14 @@
     "ms_criterion": "418.4±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/pin10-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/PIN10-PT261017A-website-record.pdf?v=4a80e3e75668",
-    "pdf_sha256": "4a80e3e75668d4e85edf20b2b29ddda4f78cc4f30e29d8796c72c221ca7fb085"
+    "pdf_sha256": "4a80e3e75668d4e85edf20b2b29ddda4f78cc4f30e29d8796c72c221ca7fb085",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/PIN10-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Pinealon (EDR)",
@@ -941,7 +1347,14 @@
     "ms_criterion": "418.4±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/pin20-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/PIN20-PT261017A-website-record.pdf?v=711c23c13b8c",
-    "pdf_sha256": "711c23c13b8ce15d1bbeb66bb5f26cb2e27eedc0a9a6ce34f14a45290262c149"
+    "pdf_sha256": "711c23c13b8ce15d1bbeb66bb5f26cb2e27eedc0a9a6ce34f14a45290262c149",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/PIN20-PT261017A-website-record.pdf"
   },
   {
     "product_name": "Pinealon (EDR)",
@@ -957,7 +1370,14 @@
     "ms_criterion": "418.4±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/pin5-pt261017a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/PIN5-PT261017A-website-record.pdf?v=8273d46fe7c9",
-    "pdf_sha256": "8273d46fe7c99d633be7857c06e6ed122c4db7ae366840982fe0f6c4b2692992"
+    "pdf_sha256": "8273d46fe7c99d633be7857c06e6ed122c4db7ae366840982fe0f6c4b2692992",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/PIN5-PT261017A-website-record.pdf"
   },
   {
     "product_name": "ARA-290 (Cibinetide)",
@@ -973,7 +1393,14 @@
     "ms_criterion": "1257.31±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ra10-pt261024a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RA10-PT261024A-website-record.pdf?v=047703c99f37",
-    "pdf_sha256": "047703c99f373a53c838ba44c33693d55f2074d1985b08cb1ca017735b94fba5"
+    "pdf_sha256": "047703c99f373a53c838ba44c33693d55f2074d1985b08cb1ca017735b94fba5",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RA10-PT261024A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -989,7 +1416,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt10-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT10-PT261021A-website-record.pdf?v=b41a23a291bc",
-    "pdf_sha256": "b41a23a291bcb7c6a53b3637ccdfd974e878921e51e2dd1c74bdfa3152354b40"
+    "pdf_sha256": "b41a23a291bcb7c6a53b3637ccdfd974e878921e51e2dd1c74bdfa3152354b40",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT10-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1005,7 +1439,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt15-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT15-PT261021A-website-record.pdf?v=9974a8111bd4",
-    "pdf_sha256": "9974a8111bd4ffc71358daa8b414ee7cab2fa69a3ad71e336bb6b68889c833be"
+    "pdf_sha256": "9974a8111bd4ffc71358daa8b414ee7cab2fa69a3ad71e336bb6b68889c833be",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT15-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1021,7 +1462,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt20-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT20-PT261021A-website-record.pdf?v=009a91e5836b",
-    "pdf_sha256": "009a91e5836b3c19390e00bccec32af0e3dd2233cbc20d6d434950c8d61f4caa"
+    "pdf_sha256": "009a91e5836b3c19390e00bccec32af0e3dd2233cbc20d6d434950c8d61f4caa",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT20-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1037,7 +1485,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt30-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT30-PT261021A-website-record.pdf?v=bef76e482b8a",
-    "pdf_sha256": "bef76e482b8a95b9aff9941bd68e2172791c74fd3c6d62c275c8f5ab8b2694a5"
+    "pdf_sha256": "bef76e482b8a95b9aff9941bd68e2172791c74fd3c6d62c275c8f5ab8b2694a5",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT30-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1053,7 +1508,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt40-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT40-PT261021A-website-record.pdf?v=5098997068a9",
-    "pdf_sha256": "5098997068a9782f10b7d95a7f500952766f2a54648d8b81cdde5b6b085fe00c"
+    "pdf_sha256": "5098997068a9782f10b7d95a7f500952766f2a54648d8b81cdde5b6b085fe00c",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT40-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1069,7 +1531,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt5-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT5-PT261021A-website-record.pdf?v=ae98fe9f9917",
-    "pdf_sha256": "ae98fe9f99174649fff7611fd98d722f4982818f5c0c5e3a0f7f45d6d0ede1ea"
+    "pdf_sha256": "ae98fe9f99174649fff7611fd98d722f4982818f5c0c5e3a0f7f45d6d0ede1ea",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT5-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1085,7 +1554,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt50-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT50-PT261021A-website-record.pdf?v=46a291281583",
-    "pdf_sha256": "46a291281583ecd9fe3737b4ed885e8a54b544ddbcd9b3ba906a5405b97998bb"
+    "pdf_sha256": "46a291281583ecd9fe3737b4ed885e8a54b544ddbcd9b3ba906a5405b97998bb",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT50-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Retatrutide",
@@ -1101,7 +1577,14 @@
     "ms_criterion": "4731.33±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/rt60-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/RT60-PT261021A-website-record.pdf?v=f9db4c8bdbdb",
-    "pdf_sha256": "f9db4c8bdbdba0d919ab2f943d6915bdf3f8d6f9c0c01da5caeb47f493dbbe54"
+    "pdf_sha256": "f9db4c8bdbdba0d919ab2f943d6915bdf3f8d6f9c0c01da5caeb47f493dbbe54",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/RT60-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Selank",
@@ -1117,7 +1600,14 @@
     "ms_criterion": "751.87±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sk10-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SK10-PT261019A-website-record.pdf?v=a08cf6dcd225",
-    "pdf_sha256": "a08cf6dcd22517079851d1f3e9e6fa08fa0a1a915dd1291e0d400b7bef03f883"
+    "pdf_sha256": "a08cf6dcd22517079851d1f3e9e6fa08fa0a1a915dd1291e0d400b7bef03f883",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SK10-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Selank",
@@ -1133,7 +1623,14 @@
     "ms_criterion": "751.87±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sk5-pt261019a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SK5-PT261019A-website-record.pdf?v=ae76274381db",
-    "pdf_sha256": "ae76274381dbdd9f708617475dee700d15c1715a5a637ffa54d2b4fe3c8c9442"
+    "pdf_sha256": "ae76274381dbdd9f708617475dee700d15c1715a5a637ffa54d2b4fe3c8c9442",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SK5-PT261019A-website-record.pdf"
   },
   {
     "product_name": "Semaglutide",
@@ -1149,7 +1646,14 @@
     "ms_criterion": "4113.58±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sm10-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SM10-PT261020A-website-record.pdf?v=0fac06ff2f86",
-    "pdf_sha256": "0fac06ff2f86dc5fdb01a249c192e5e5b095e378dca47fe401761f1825816bb4"
+    "pdf_sha256": "0fac06ff2f86dc5fdb01a249c192e5e5b095e378dca47fe401761f1825816bb4",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SM10-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Semaglutide",
@@ -1165,7 +1669,14 @@
     "ms_criterion": "4113.58±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sm15-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SM15-PT261020A-website-record.pdf?v=40fb4adb4ce1",
-    "pdf_sha256": "40fb4adb4ce17f5522ff7290d97056a56af626156538f6ba12bee8cf18665ee5"
+    "pdf_sha256": "40fb4adb4ce17f5522ff7290d97056a56af626156538f6ba12bee8cf18665ee5",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SM15-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Semaglutide",
@@ -1181,7 +1692,14 @@
     "ms_criterion": "4113.58±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sm20-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SM20-PT261020A-website-record.pdf?v=265e955f0c5e",
-    "pdf_sha256": "265e955f0c5e397a5f5ef84f9dce258b338b8a59b9e051cd35c6f7025f0fecfd"
+    "pdf_sha256": "265e955f0c5e397a5f5ef84f9dce258b338b8a59b9e051cd35c6f7025f0fecfd",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SM20-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Semaglutide",
@@ -1197,7 +1715,14 @@
     "ms_criterion": "4113.58±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sm30-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SM30-PT261020A-website-record.pdf?v=1be7ce29ed99",
-    "pdf_sha256": "1be7ce29ed998cb66d64cf9dcf62457a10d664afd355d3348863ca7e825201ce"
+    "pdf_sha256": "1be7ce29ed998cb66d64cf9dcf62457a10d664afd355d3348863ca7e825201ce",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SM30-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Semaglutide",
@@ -1213,7 +1738,14 @@
     "ms_criterion": "4113.58±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/sm5-pt261020a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SM5-PT261020A-website-record.pdf?v=da84aebd67d2",
-    "pdf_sha256": "da84aebd67d2270bb8611bb8d30f7fbb17bbda1ff6814379795ab4f793dd78da"
+    "pdf_sha256": "da84aebd67d2270bb8611bb8d30f7fbb17bbda1ff6814379795ab4f793dd78da",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SM5-PT261020A-website-record.pdf"
   },
   {
     "product_name": "Sermorelin (GHRH 1-29)",
@@ -1229,7 +1761,14 @@
     "ms_criterion": "3357.91±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/smo10-pt261016a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SMO10-PT261016A-website-record.pdf?v=f2882bb3740b",
-    "pdf_sha256": "f2882bb3740b4d5eff800ba1b6e3898fec1cf935ffced27aebf6858f1273ca89"
+    "pdf_sha256": "f2882bb3740b4d5eff800ba1b6e3898fec1cf935ffced27aebf6858f1273ca89",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SMO10-PT261016A-website-record.pdf"
   },
   {
     "product_name": "Sermorelin (GHRH 1-29)",
@@ -1245,7 +1784,14 @@
     "ms_criterion": "3357.91±0.1Da",
     "official_batch_url": "https://peptidetrade.net/coa/smo5-pt261016a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/SMO5-PT261016A-website-record.pdf?v=2237acb267b3",
-    "pdf_sha256": "2237acb267b34500f56206b690875d4b6ba43c373155db396ddf9a14aecdfd03"
+    "pdf_sha256": "2237acb267b34500f56206b690875d4b6ba43c373155db396ddf9a14aecdfd03",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/SMO5-PT261016A-website-record.pdf"
   },
   {
     "product_name": "Thymosin alpha 1",
@@ -1261,7 +1807,14 @@
     "ms_criterion": "3108.32±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ta10-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TA10-PT261021A-website-record.pdf?v=31638ab372e5",
-    "pdf_sha256": "31638ab372e562ce2d41dbcc72479a4668326a1ae0eb24f7e85f4483db900abd"
+    "pdf_sha256": "31638ab372e562ce2d41dbcc72479a4668326a1ae0eb24f7e85f4483db900abd",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TA10-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Thymosin alpha 1",
@@ -1277,7 +1830,14 @@
     "ms_criterion": "3108.32±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/ta5-pt261021a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TA5-PT261021A-website-record.pdf?v=e3aa9851a1aa",
-    "pdf_sha256": "e3aa9851a1aa901733c64152f0f91fca78026a9a86e65be68645a696981df17c"
+    "pdf_sha256": "e3aa9851a1aa901733c64152f0f91fca78026a9a86e65be68645a696981df17c",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TA5-PT261021A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1293,7 +1853,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr10-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR10-PT261023A-website-record.pdf?v=07e577341069",
-    "pdf_sha256": "07e577341069d159aa5908e459b00813774c0567b3717f2778546538fde7d371"
+    "pdf_sha256": "07e577341069d159aa5908e459b00813774c0567b3717f2778546538fde7d371",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR10-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1309,7 +1876,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr15-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR15-PT261023A-website-record.pdf?v=ebfccfa7a6f5",
-    "pdf_sha256": "ebfccfa7a6f592485b0293fbb8dc7693899c251ee43701ddd5462571544c6e47"
+    "pdf_sha256": "ebfccfa7a6f592485b0293fbb8dc7693899c251ee43701ddd5462571544c6e47",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR15-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1325,7 +1899,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr20-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR20-PT261023A-website-record.pdf?v=d70e1288a6b3",
-    "pdf_sha256": "d70e1288a6b31593720f9bc533a73f83199d1bb26c66ccbce0bfb9f4fda9078b"
+    "pdf_sha256": "d70e1288a6b31593720f9bc533a73f83199d1bb26c66ccbce0bfb9f4fda9078b",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR20-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1341,7 +1922,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr30-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR30-PT261023A-website-record.pdf?v=b78c565999be",
-    "pdf_sha256": "b78c565999be72b0f82823fb82a21b6c98be4f3ba041e6587a9a62e7d77331e4"
+    "pdf_sha256": "b78c565999be72b0f82823fb82a21b6c98be4f3ba041e6587a9a62e7d77331e4",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR30-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1357,7 +1945,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr40-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR40-PT261023A-website-record.pdf?v=153557098a2a",
-    "pdf_sha256": "153557098a2ae7d68b73848cfbc3c1362551f3e6c92f5ba317d8fbe5f9334af6"
+    "pdf_sha256": "153557098a2ae7d68b73848cfbc3c1362551f3e6c92f5ba317d8fbe5f9334af6",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR40-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1373,7 +1968,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr5-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR5-PT261023A-website-record.pdf?v=de91da72b217",
-    "pdf_sha256": "de91da72b217652270f60b48f23b5fe49c8a0ea95dfda710fc45f45725b11de4"
+    "pdf_sha256": "de91da72b217652270f60b48f23b5fe49c8a0ea95dfda710fc45f45725b11de4",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR5-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1389,7 +1991,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr50-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR50-PT261023A-website-record.pdf?v=92e68397faba",
-    "pdf_sha256": "92e68397fabae9b2d159092330e2dd2dd26b545a7702b73e54f036b96773bed8"
+    "pdf_sha256": "92e68397fabae9b2d159092330e2dd2dd26b545a7702b73e54f036b96773bed8",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR50-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1405,7 +2014,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr60-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR60-PT261023A-website-record.pdf?v=b94fa9a468c7",
-    "pdf_sha256": "b94fa9a468c739f86150ec3fea31bc5480dab84223760114a40b34ac5ddd0722"
+    "pdf_sha256": "b94fa9a468c739f86150ec3fea31bc5480dab84223760114a40b34ac5ddd0722",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR60-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tirzepatide",
@@ -1421,7 +2037,14 @@
     "ms_criterion": "4813.45±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tr80-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TR80-PT261023A-website-record.pdf?v=9c0386556bee",
-    "pdf_sha256": "9c0386556beeba5d747abd4451cd8019fa70518ed7b6c64b240bdb70c8560c59"
+    "pdf_sha256": "9c0386556beeba5d747abd4451cd8019fa70518ed7b6c64b240bdb70c8560c59",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TR80-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tesamorelin",
@@ -1437,7 +2060,14 @@
     "ms_criterion": "5135.77±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tsm10-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TSM10-PT261023A-website-record.pdf?v=6110852626d0",
-    "pdf_sha256": "6110852626d089405456da7581fbed7fcc973334cb83539b7d05940448af88a4"
+    "pdf_sha256": "6110852626d089405456da7581fbed7fcc973334cb83539b7d05940448af88a4",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TSM10-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tesamorelin",
@@ -1453,7 +2083,14 @@
     "ms_criterion": "5135.77±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tsm20-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TSM20-PT261023A-website-record.pdf?v=36a64f51bef6",
-    "pdf_sha256": "36a64f51bef6a7ef847b5c51cfa524ff27fb10c0c673c39613baa9eeeaa47f1b"
+    "pdf_sha256": "36a64f51bef6a7ef847b5c51cfa524ff27fb10c0c673c39613baa9eeeaa47f1b",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TSM20-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tesamorelin",
@@ -1469,7 +2106,14 @@
     "ms_criterion": "5135.77±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tsm40-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TSM40-PT261023A-website-record.pdf?v=c2dabbb09bdf",
-    "pdf_sha256": "c2dabbb09bdf511a787c651a2947225b05eb705eb7bdea16bbef8e7b07e32048"
+    "pdf_sha256": "c2dabbb09bdf511a787c651a2947225b05eb705eb7bdea16bbef8e7b07e32048",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TSM40-PT261023A-website-record.pdf"
   },
   {
     "product_name": "Tesamorelin",
@@ -1485,7 +2129,14 @@
     "ms_criterion": "5135.77±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/tsm5-pt261023a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/TSM5-PT261023A-website-record.pdf?v=08282f7a4dc2",
-    "pdf_sha256": "08282f7a4dc22d78fa6864e3fe41d76ccec5a432e7400619ea9908c9c12297bb"
+    "pdf_sha256": "08282f7a4dc22d78fa6864e3fe41d76ccec5a432e7400619ea9908c9c12297bb",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/TSM5-PT261023A-website-record.pdf"
   },
   {
     "product_name": "VIP (Vasoactive Intestinal Peptide)",
@@ -1501,7 +2152,14 @@
     "ms_criterion": "3325.7±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/vip10-pt261025a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/VIP10-PT261025A-website-record.pdf?v=1421f4f53336",
-    "pdf_sha256": "1421f4f53336ef72d9897738df81507a5be09b5855c4e188b525c1b26303f5d7"
+    "pdf_sha256": "1421f4f53336ef72d9897738df81507a5be09b5855c4e188b525c1b26303f5d7",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/VIP10-PT261025A-website-record.pdf"
   },
   {
     "product_name": "Semax",
@@ -1517,7 +2175,14 @@
     "ms_criterion": "813.93±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/xa10-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/XA10-PT261018A-website-record.pdf?v=cd25fb1cf528",
-    "pdf_sha256": "cd25fb1cf5288320f4a13f14a23c3516a2b2d08f64eebb20f6da040cde8d5290"
+    "pdf_sha256": "cd25fb1cf5288320f4a13f14a23c3516a2b2d08f64eebb20f6da040cde8d5290",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/XA10-PT261018A-website-record.pdf"
   },
   {
     "product_name": "Semax",
@@ -1533,6 +2198,13 @@
     "ms_criterion": "813.93±0.1 Da",
     "official_batch_url": "https://peptidetrade.net/coa/xa5-pt261018a",
     "official_pdf_url": "https://peptidetrade.net/coa/files/XA5-PT261018A-website-record.pdf?v=66e51afb319a",
-    "pdf_sha256": "66e51afb319a0a7048ac01ca5fa7b122c9fe6228a7197645bef105f0e67fc534"
+    "pdf_sha256": "66e51afb319a0a7048ac01ca5fa7b122c9fe6228a7197645bef105f0e67fc534",
+    "record_status": "published",
+    "quality_disposition_code": "not_stated",
+    "pdf_evidence_type": "website_record",
+    "snapshot_version": "v2026.12.02.2",
+    "snapshot_date": "2026-12-02",
+    "archive_release_url": "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.2",
+    "archive_pdf_path": "PDF/XA5-PT261018A-website-record.pdf"
   }
 ]
