@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this version for the data snapshot. Cite the official batch page and website record version for individual analytical results."
+title: "PeptideTrade COA Records"
+type: dataset
+authors:
+  - name: "PeptideTrade"
+    website: "https://peptidetrade.net"
+version: "2026.12.02.1"
+date-released: 2026-12-02
+url: "https://peptidetrade.net/coa"
+repository-artifact: "https://github.com/peptidetrade-net/peptidetrade-coa-records/releases/tag/v2026.12.02.1"
+abstract: "Versioned snapshot of 96 public PeptideTrade website batch records. Includes a machine-readable batch index, watermarked website-record PDFs, their SHA-256 checksums and links to official lot records."
+keywords:
+  - "certificate of analysis"
+  - "batch records"
+  - "research peptides"
+  - "file verification"
